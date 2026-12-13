@@ -2,7 +2,7 @@
 
 # Foodie Hub
 
-**A responsive restaurant landing page built with plain HTML and CSS.**
+**A restaurant landing page built with plain HTML and CSS.**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -14,7 +14,7 @@
 
 ## Overview
 
-Foodie Hub is a single-page site for a fictional restaurant. It was built as a week-one front-end exercise and uses no framework or build step: one HTML file and one stylesheet, plus Font Awesome icons from a CDN.
+Foodie Hub is a single-page restaurant site. It uses no framework or build step: one HTML file and one stylesheet, plus Font Awesome icons from a CDN.
 
 ## Sections
 
